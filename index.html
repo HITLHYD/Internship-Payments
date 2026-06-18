@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HITL PVT LTD - Professional Internship Program. ISO 9001:2015 Certified. 7027+ Happy Interns. Only ₹926">
+    <title>HITL PVT LTD - Professional Internship Program | 8+ Domains | 24/7 Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            color: #1f2937;
+            line-height: 1.6;
+            background: #ffffff;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header/Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            top: -50px;
+            right: -50px;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 50%;
+            bottom: -30px;
+            left: 20%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .badge-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 2rem;
+        }
+
+        .badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #4F46E5;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* About HITL Section */
+        .about-section {
+            padding: 3rem 1rem;
+            background: #f9fafb;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            color: #111827;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .about-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .about-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+            color: #4F46E5;
+        }
+
+        .about-card p {
+            color: #6b7280;
+            line-height: 1.6;
+        }
+
+        .about-card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Stats Section */
+        .stats-section {
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+            color: white;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 0.75rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        /* Domains Section */
+        .domains-section {
+            padding: 3rem 1rem;
+            background: white;
+        }
+
+        .domains-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .domain-card {
+            background: linear-gradient(135deg, #4F46E5 0%, #6366F1 100%);
+            color: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .domain-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(79, 70, 229, 0.3);
+        }
+
+        .domain-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .domain-card h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* Success Stories Section */
+        .stories-section {
+            padding: 3rem 1rem;
+            background: #f9fafb;
+        }
+
+        .carousel {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .carousel-container {
+            display: flex;
+            overflow: hidden;
+            border-radius: 0.75rem;
+            position: relative;
+            height: 300px;
+        }
+
+        .story-slide {
+            min-width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: white;
+            padding: 2rem;
+            text-align: center;
+            transition: transform 0.5s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .story-slide.active {
+            display: flex;
+        }
+
+        .story-slide.hidden {
+            display: none;
+        }
+
+        .story-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 4px solid #4F46E5;
+        }
+
+        .story-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: #111827;
+            margin-bottom: 0.5rem;
+        }
+
+        .story-domain {
+            display: inline-block;
+            background: #4F46E5;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .story-quote {
+            color: #6b7280;
+            font-style: italic;
+            margin-bottom: 1rem;
+        }
+
+        .star-rating {
+            font-size: 1.25rem;
+            letter-spacing: 0.25rem;
+            margin-bottom: 1rem;
+            color: #fbbf24;
+        }
+
+        .carousel-controls {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .carousel-btn {
+            background: #4F46E5;
+            color: white;
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-btn:hover {
+            background: #6366F1;
+            transform: scale(1.1);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #d1d5db;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active {
+            background: #4F46E5;
+            width: 30px;
+            border-radius: 5px;
+        }
+
+        /* Payment Section */
+        .payment-section {
+            padding: 3rem 1rem;
+            background: white;
+        }
+
+        .payment-content {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .payment-box {
+            background: linear-gradient(135deg, #f3f4f6 0%, #ffffff 100%);
+            padding: 2.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .qr-code-container {
+            background: white;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            display: inline-block;
+            margin: 1.5rem 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .qr-code-container img {
+            max-width: 250px;
+            width: 100%;
+            height: auto;
+        }
+
+        .payment-details {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .payment-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: #111827;
+        }
+
+        .detail-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .detail-item:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            color: #6b7280;
+        }
+
+        .detail-value {
+            font-weight: 600;
+            color: #111827;
+        }
+
+        .instructions {
+            background: #dbeafe;
+            border: 1px solid #93c5fd;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin: 1.5rem 0;
+            text-align: left;
+        }
+
+        .instructions h4 {
+            color: #1e40af;
+            margin-bottom: 1rem;
+        }
+
+        .instructions ol {
+            margin-left: 1.5rem;
+            color: #1f2937;
+        }
+
+        .instructions li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        /* Success Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1rem;
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: slideUp 0.3s ease;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .success-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: pulse 0.6s ease;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        .modal-content h2 {
+            font-size: 1.75rem;
+            color: #059669;
+            margin-bottom: 1rem;
+        }
+
+        .modal-content p {
+            color: #6b7280;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+        }
+
+        .modal-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .modal-buttons button {
+            flex: 1;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-continue {
+            background: #4F46E5;
+            color: white;
+        }
+
+        .btn-continue:hover {
+            background: #6366F1;
+        }
+
+        .btn-whatsapp {
+            background: #22c55e;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background: #16a34a;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: white;
+            padding: 3rem 1rem 1rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-col h3 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        .footer-col p,
+        .footer-col a {
+            color: #94a3b8;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-col a:hover {
+            color: #4F46E5;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #1e293b;
+            padding-top: 2rem;
+            text-align: center;
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 1.75rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .btn-group {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .stat-number {
+                font-size: 2rem;
+            }
+
+            .domain-card {
+                padding: 1.5rem;
+            }
+
+            .carousel-container {
+                height: 250px;
+            }
+
+            .story-slide {
+                padding: 1.5rem;
+            }
+
+            .modal-content {
+                width: 95%;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>HITL PVT LTD</h1>
+                <p class="hero-subtitle">Launch Your Tech Career with Professional Internship Training</p>
+                <div class="badge-group">
+                    <div class="badge">🏆 ISO 9001:2015 Certified</div>
+                    <div class="badge">📋 MSME Registered</div>
+                    <div class="badge">⭐ Industry Recognized</div>
+                </div>
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="scrollToSection('domains')">Explore Domains</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('payment')">Enroll Now - ₹926</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About HITL Section -->
+    <section class="about-section">
+        <div class="container">
+            <h2 class="section-title">About HITL PVT LTD</h2>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-card-icon">🎓</div>
+                    <h3>Professional Training</h3>
+                    <p>Industry-standard curriculum designed by experts with real-world experience and practical projects.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">👨‍💼</div>
+                    <h3>Expert Mentorship</h3>
+                    <p>Learn from industry professionals with 24/7 mentor support to guide your learning journey.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">🚀</div>
+                    <h3>Career Growth</h3>
+                    <p>Build portfolio projects and get placed with leading tech companies across India.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">7,027+</div>
+                    <div class="stat-label">students Completed Internships</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">22+</div>
+                    <div class="stat-label">Companies Placed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">18+</div>
+                    <div class="stat-label">Technology Domains</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Mentor Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Domains Section -->
+    <section class="domains-section" id="domains">
+        <div class="container">
+            <h2 class="section-title">Explore Our Domains</h2>
+            <div class="domains-grid">
+                <div class="domain-card">
+                    <div class="domain-icon">🎨</div>
+                    <h3>Frontend Development</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">⚙️</div>
+                    <h3>Backend Development</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🔗</div>
+                    <h3>Full Stack Development</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">📊</div>
+                    <h3>Data Analytics</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🌐</div>
+                    <h3>Web Development</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🔌</div>
+                    <h3>Embedded Systems</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">📡</div>
+                    <h3>IoT Development</h3>
+                </div>
+                <div class="domain-card">
+                    <div class="domain-icon">🤖</div>
+                    <h3>Robotics</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="stories-section">
+        <div class="container">
+            <h2 class="section-title">Success Stories</h2>
+            <div class="carousel">
+                <div class="carousel-container">
+                    <div class="story-slide active">
+                        <img src="stories-frontend.png" alt="Frontend Developer" class="story-avatar">
+                        <div class="story-name">Priya Sharma</div>
+                        <div class="story-domain">Frontend Development</div>
+                        <div class="star-rating">★★★★★</div>
+                        <div class="story-quote">"HITL internship transformed my frontend skills. Now I'm working as Senior Frontend Developer at a top MNC!"</div>
+                    </div>
+                    <div class="story-slide hidden">
+                        <img src="stories-backend.png" alt="Backend Developer" class="story-avatar">
+                        <div class="story-name">Arjun Kumar</div>
+                        <div class="story-domain">Backend Development</div>
+                        <div class="star-rating">★★★★★</div>
+                        <div class="story-quote">"The backend training was comprehensive and practical. I got placed within 2 months of completing the internship!"</div>
+                    </div>
+                    <div class="story-slide hidden">
+                        <img src="stories-fullstack.png" alt="Full Stack Developer" class="story-avatar">
+                        <div class="story-name">Sneha Patel</div>
+                        <div class="story-domain">Full Stack Development</div>
+                        <div class="star-rating">★★★★★</div>
+                        <div class="story-quote">"Full stack training gave me end-to-end web development expertise. Now building scalable applications!"</div>
+                    </div>
+                    <div class="story-slide hidden">
+                        <img src="stories-analytics.png" alt="Data Analyst" class="story-avatar">
+                        <div class="story-name">Rahul Desai</div>
+                        <div class="story-domain">Data Analytics</div>
+                        <div class="star-rating">★★★★★</div>
+                        <div class="story-quote">"Data Analytics training at HITL helped me land a role at a Fortune 500 company with 40% higher salary!"</div>
+                    </div>
+                    <div class="story-slide hidden">
+                        <img src="stories-iot.png" alt="IoT Developer" class="story-avatar">
+                        <div class="story-name">Isha Singh</div>
+                        <div class="story-domain">IoT Development</div>
+                        <div class="star-rating">★★★★★</div>
+                        <div class="story-quote">"IoT internship was exactly what I needed. Built real-world projects that impressed my interviewers!"</div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn" onclick="prevStory()">❮</button>
+                    <button class="carousel-btn" onclick="nextStory()">❯</button>
+                </div>
+                <div class="carousel-dots" id="dots-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Section -->
+    <section class="payment-section" id="payment">
+        <div class="container">
+            <h2 class="section-title">Quick Payment via UPI</h2>
+            <div class="payment-content">
+                <div class="payment-box">
+                    <h3>Scan & Pay</h3>
+                    <p style="color: #6b7280; margin-bottom: 1rem;">Use any UPI app to scan the QR code below</p>
+                    
+                    <div class="qr-code-container">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=hitlpayment@ibl&pn=HITL%20PVT%20LTD&am=926&tn=HITL%20Internship%20Enrollment" alt="Payment QR Code">
+                    </div>
+
+                    <div class="payment-details">
+                        <h4>Payment Details</h4>
+                        <div class="detail-item">
+                            <span class="detail-label">Amount</span>
+                            <span class="detail-value">₹926</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">UPI ID</span>
+                            <span class="detail-value">hitlpayment@ibl</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Company</span>
+                            <span class="detail-value">HITL PVT LTD</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Purpose</span>
+                            <span class="detail-value">Internship Enrollment</span>
+                        </div>
+                    </div>
+
+                    <div class="instructions">
+                        <h4>How to Proceed:</h4>
+                        <ol>
+                            <li>Scan the QR code with your phone camera</li>
+                            <li>Complete the payment of ₹926 through your UPI app</li>
+                            <li>You will instantly receive registration confirmation</li>
+                            <li>Access your internship dashboard immediately</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Confirmation Modal -->
+    <div class="modal" id="successModal">
+        <div class="modal-content">
+            <div class="success-icon">✓</div>
+            <h2>Registration Successful!</h2>
+            <p>Welcome to HITL PVT LTD Internship Program! Your registration has been confirmed.</p>
+            <p style="font-size: 0.95rem; color: #6b7280;">You will receive an email shortly with your dashboard login credentials and next steps.</p>
+            <div class="modal-buttons">
+                <button class="btn-continue" onclick="closeModal()">Go to Dashboard</button>
+                <button class="btn-whatsapp" onclick="shareOnWhatsApp()">Share on WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>HITL PVT LTD</h3>
+                    <p>ISO 9001:2015 Certified Company</p>
+                    <p>Registered under MSME, Govt of India</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <a href="#domains">Explore Domains</a>
+                    <a href="#payment">Enrollment</a>
+                    <a href="#stories">Success Stories</a>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact & Payment</h3>
+                    <p>UPI: hitlpayment@ibl</p>
+                    <p>Amount: ₹926 only</p>
+                    <p>Support: 24/7 Available</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 HITL PVT LTD. All rights reserved. | ISO 9001:2015 Certified</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Carousel functionality
+        let currentStory = 0;
+        const totalStories = document.querySelectorAll('.story-slide').length;
+        let storyInterval;
+
+        function initCarousel() {
+            updateDots();
+            startAutoCarousel();
+        }
+
+        function updateDots() {
+            const dotsContainer = document.getElementById('dots-container');
+            dotsContainer.innerHTML = '';
+            for (let i = 0; i < totalStories; i++) {
+                const dot = document.createElement('div');
+                dot.className = 'dot' + (i === currentStory ? ' active' : '');
+                dot.onclick = () => goToStory(i);
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        function showStory(n) {
+            const slides = document.querySelectorAll('.story-slide');
+            if (n >= totalStories) currentStory = 0;
+            if (n < 0) currentStory = totalStories - 1;
+            
+            slides.forEach(slide => {
+                slide.classList.remove('active');
+                slide.classList.add('hidden');
+            });
+            slides[currentStory].classList.add('active');
+            slides[currentStory].classList.remove('hidden');
+            updateDots();
+        }
+
+        function nextStory() {
+            currentStory++;
+            showStory(currentStory);
+            resetAutoCarousel();
+        }
+
+        function prevStory() {
+            currentStory--;
+            showStory(currentStory);
+            resetAutoCarousel();
+        }
+
+        function goToStory(n) {
+            currentStory = n;
+            showStory(currentStory);
+            resetAutoCarousel();
+        }
+
+        function startAutoCarousel() {
+            storyInterval = setInterval(() => {
+                nextStory();
+            }, 5000);
+        }
+
+        function resetAutoCarousel() {
+            clearInterval(storyInterval);
+            startAutoCarousel();
+        }
+
+        // Modal functions
+        function showSuccessModal() {
+            document.getElementById('successModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('successModal').classList.remove('active');
+        }
+
+        function shareOnWhatsApp() {
+            const message = `🎉 I just enrolled in HITL PVT LTD Internship Program!\n\n📱 *Payment: ₹926 Only*\n💼 Domains: Frontend, Backend, Full Stack, Data Analytics, Web Development, Embedded Systems, IoT, Robotics & More!\n✅ ISO 9001:2015 Certified\n👥 7,027+ Members Already Completed!\n\nScan the QR code to join: https://your-domain.com`;
+            const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+
+        // Click QR code to show success modal (simulating payment confirmation)
+        document.addEventListener('DOMContentLoaded', function() {
+            initCarousel();
+            
+            const qrImage = document.querySelector('.qr-code-container img');
+            if (qrImage) {
+                qrImage.style.cursor = 'pointer';
+                qrImage.addEventListener('click', function() {
+                    showSuccessModal();
+                });
+            }
+        });
+
+        // Close modal when clicking outside
+        window.addEventListener('click', function(event) {
+            const modal = document.getElementById('successModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
